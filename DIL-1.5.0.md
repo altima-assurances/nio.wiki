@@ -8,7 +8,9 @@ Ajout d'un endpoint pour filtrer tous les consentements utilisateur
 
 # Otoroshi
 
-
+Sur l'interface d'otoroshi de l'env respectif chercher le service Nio
+Dans ce service dans le menu client settings changer `Client global timeout` de 10000 à 60000
+Sauvegarder et quitter
 
 # A installer en rct sur la VM refp mais sur la VM gdpr en pprod et prod
 
@@ -16,7 +18,7 @@ Télécharger le jar sur l'artifactory
 
 Selon l'environnement le déposer sur la VM refp en rct et sur la VM gdpr en pprod et prod
 
-Renommer l'ancien jar nio.jar sur la VM dans $APP_PATH/nio par nio-1.0.0.jar afin de garder un historique des jars
+Renommer l'ancien jar `nio.jar` sur la VM dans $APP_PATH/nio par `nio-1.0.0.jar` afin de garder un historique des jars
 
 Créer un lien symbolique avec le nouveau jar
 ```
