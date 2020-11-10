@@ -18,7 +18,7 @@ Télécharger le jar sur l'artifactory
 
 http://10.0.4.44:8081/artifactory/livrables/nio/nio-1.1.0.jar
 
-Selon l'environnement le déposer sur la VM refp en rct et sur la VM gdpr en pprod et prod
+Selon l'environnement le déposer sur la VM refp en rct et sur la VM gdpr en pprod et prod dans `/$APP_PATH/nio`
 
 Renommer l'ancien jar `nio.jar` sur la VM dans $APP_PATH/nio par `nio-1.0.0.jar` afin de garder un historique des jars
 
