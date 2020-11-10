@@ -9,7 +9,7 @@ Ajout d'un endpoint pour filtrer tous les consentements utilisateur
 # Otoroshi
 
 Sur l'interface d'otoroshi de l'env respectif chercher le service Nio
-Dans ce service dans le menu client settings changer `Client global timeout` de 10000 à 60000
+Dans ce service dans le menu client settings changer `Client global timeout` de 10000 à 30000
 Sauvegarder et quitter
 
 # A installer en rct sur la VM refp mais sur la VM gdpr en pprod et prod
