@@ -35,7 +35,7 @@ systemctl restart nio
 
 Vérifier que le service a bien démarré
 `
-systemctl status altima-api-dibox-webhook
+systemctl status nio
 `
 
 Regarder les logs
