@@ -1,0 +1,1 @@
+![architecture](https://github.com/altima-assurances/nio/blob/master/architecture/architecture.png)
